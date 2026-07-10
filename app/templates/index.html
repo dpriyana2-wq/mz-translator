@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mediamaz AI Document Translator</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <h1>Mediamaz AI Document Translator</h1>
+        <p class="muted">PDF Mandarin/Inggris → Word bahasa Indonesia, Arial 11, spasi 1.</p>
+      </div>
+      <form method="post" action="/logout"><button class="secondary">Keluar</button></form>
+    </header>
+
+    <section class="card">
+      <h2>Upload PDF</h2>
+      <form id="uploadForm">
+        <input id="files" name="files" type="file" accept="application/pdf" multiple required>
+        <button id="uploadButton" type="submit">Mulai Terjemahkan</button>
+      </form>
+      <p id="message" class="muted"></p>
+    </section>
+
+    <section class="card">
+      <div class="section-title"><h2>Daftar Dokumen</h2><button id="refresh" class="secondary">Refresh</button></div>
+      <div id="jobs"></div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
